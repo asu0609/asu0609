@@ -35,4 +35,3 @@
   <!---->
 </div>
 
-<p align="center"><sub>asu0609 utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=asu0609">GitSkins</a></sub></p>
